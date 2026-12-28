@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="蔣凱柏的個人介紹頁｜混沌系中二風格">
+  <title>蔣凱柏｜混沌領域</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090711;
+      --panel: rgba(22, 16, 39, .82);
+      --purple: #a855f7;
+      --pink: #ec4899;
+      --muted: #b9accb;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: #f8f3ff;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background:
+        radial-gradient(ellipse at 15% 15%, rgba(126, 34, 206, .22), transparent 38%),
+        radial-gradient(ellipse at 85% 75%, rgba(219, 39, 119, .14), transparent 35%),
+        var(--bg);
+      display: grid;
+      place-items: center;
+      padding: 32px 18px;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: .16;
+      background-image: linear-gradient(rgba(168,85,247,.12) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(168,85,247,.12) 1px, transparent 1px);
+      background-size: 42px 42px;
+      mask-image: linear-gradient(to bottom, black, transparent 90%);
+    }
+    main { width: min(760px, 100%); position: relative; }
+    .eyebrow {
+      text-align: center;
+      color: #d8b4fe;
+      letter-spacing: .32em;
+      font-size: .75rem;
+      margin-bottom: 14px;
+    }
+    .card {
+      position: relative;
+      padding: clamp(28px, 7vw, 58px);
+      border: 1px solid rgba(192, 132, 252, .38);
+      border-radius: 24px;
+      background: linear-gradient(145deg, rgba(30, 20, 49, .94), rgba(12, 9, 22, .96));
+      box-shadow: 0 0 60px rgba(147, 51, 234, .15), inset 0 0 35px rgba(168,85,247,.05);
+      overflow: hidden;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      width: 220px; height: 220px;
+      right: -110px; top: -110px;
+      border: 1px solid rgba(236,72,153,.35);
+      border-radius: 50%;
+      box-shadow: 0 0 0 18px rgba(236,72,153,.035), 0 0 0 38px rgba(168,85,247,.025);
+    }
+    .symbol {
+      width: 76px; height: 76px;
+      display: grid; place-items: center;
+      margin: 0 auto 22px;
+      border: 1px solid rgba(216,180,254,.65);
+      border-radius: 50%;
+      color: #f0abfc;
+      font-size: 2rem;
+      text-shadow: 0 0 18px #c084fc;
+      box-shadow: 0 0 28px rgba(168,85,247,.24), inset 0 0 20px rgba(168,85,247,.12);
+    }
+    h1 {
+      text-align: center;
+      margin: 0;
+      font-size: clamp(2.3rem, 8vw, 4.2rem);
+      letter-spacing: .12em;
+      text-shadow: 0 0 22px rgba(192,132,252,.65);
+    }
+    .subtitle {
+      text-align: center;
+      margin: 12px 0 34px;
+      color: var(--muted);
+      letter-spacing: .2em;
+      font-size: .82rem;
+    }
+    .quote {
+      text-align: center;
+      padding: 18px 12px;
+      margin: 0 0 30px;
+      border-top: 1px solid rgba(192,132,252,.25);
+      border-bottom: 1px solid rgba(192,132,252,.25);
+      color: #f5d0fe;
+      font-size: clamp(1rem, 3vw, 1.25rem);
+      letter-spacing: .08em;
+    }
+    .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .stat {
+      padding: 22px 18px;
+      border: 1px solid rgba(168,85,247,.28);
+      border-radius: 16px;
+      background: var(--panel);
+    }
+    .stat-label {
+      color: #c4b5fd;
+      font-size: .78rem;
+      letter-spacing: .2em;
+      margin-bottom: 10px;
+    }
+    .stat-value { font-size: clamp(1.1rem, 3.5vw, 1.45rem); font-weight: 700; }
+    .stat p { color: var(--muted); font-size: .88rem; line-height: 1.7; margin: 9px 0 0; }
+    .footer {
+      text-align: center;
+      color: #8e7da5;
+      font-size: .75rem;
+      letter-spacing: .18em;
+      margin-top: 30px;
+    }
+    .glow { color: #f0abfc; }
+    @media (max-width: 520px) {
+      .stats { grid-template-columns: 1fr; }
+      .subtitle { letter-spacing: .1em; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .symbol { animation: pulse 3s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 100% { box-shadow: 0 0 22px rgba(168,85,247,.2), inset 0 0 20px rgba(168,85,247,.1); }
+        50% { box-shadow: 0 0 38px rgba(236,72,153,.38), inset 0 0 24px rgba(168,85,247,.2); }
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">✦ CLASSIFIED PROFILE · CHAOS ARCHIVE ✦</div>
+    <section class="card" aria-labelledby="name">
+      <div class="symbol" aria-hidden="true">☠</div>
+      <h1 id="name">蔣凱柏</h1>
+      <p class="subtitle">THE CHAOS MASTER ／ 混沌領域的持有者</p>
+      <p class="quote">「吾之存在，即是規則的例外。」</p>
+      <div class="stats">
+        <article class="stat">
+          <div class="stat-label">INTEREST ／ 興趣</div>
+          <div class="stat-value">🎱 撞球</div>
+          <p>黑白球之間，掌控每一次命運的走向。</p>
+        </article>
+        <article class="stat">
+          <div class="stat-label">SPECIAL SKILL ／ 專長</div>
+          <div class="stat-value">⚡ 耍白目</div>
+          <p>以出其不意的發言，打亂全場節奏。</p>
+        </article>
+      </div>
+      <p class="footer">白目之力・究極型態　｜　中二之魂，永不熄滅</p>
+    </section>
+  </main>
+</body>
+</html>
