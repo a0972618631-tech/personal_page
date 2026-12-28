@@ -68,6 +68,16 @@
       border-radius: 50%;
       box-shadow: 0 0 0 18px rgba(236,72,153,.035), 0 0 0 38px rgba(168,85,247,.025);
     }
+    .profile-photo {
+      display: block;
+      width: min(220px, 65%);
+      aspect-ratio: 1;
+      object-fit: cover;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      border: 3px solid rgba(216,180,254,.8);
+      box-shadow: 0 0 30px rgba(168,85,247,.35), 0 0 55px rgba(236,72,153,.14);
+    }
     .symbol {
       width: 76px; height: 76px;
       display: grid; place-items: center;
@@ -143,6 +153,7 @@
   <main>
     <div class="eyebrow">✦ CLASSIFIED PROFILE · CHAOS ARCHIVE ✦</div>
     <section class="card" aria-labelledby="name">
+      <img class="profile-photo" src="profile.webp" alt="蔣凱柏的個人照片">
       <div class="symbol" aria-hidden="true">☠</div>
       <h1 id="name">蔣凱柏</h1>
       <p class="subtitle">THE CHAOS MASTER ／ 混沌領域的持有者</p>
